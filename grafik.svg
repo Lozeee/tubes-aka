@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" font-family="sans-serif" font-size="13">
+<rect width="100%" height="100%" fill="white"/>
+<text x="90" y="30" font-size="18">Running Time Counting Sort</text>
+<line x1="90" x2="850" y1="440" y2="440" stroke="#ddd"/>
+<text x="82" y="444" text-anchor="end">0.0</text>
+<text x="90" y="462" text-anchor="middle">0</text>
+<line x1="90" x2="850" y1="364" y2="364" stroke="#ddd"/>
+<text x="82" y="368" text-anchor="end">75.5</text>
+<text x="242" y="462" text-anchor="middle">3000</text>
+<line x1="90" x2="850" y1="288" y2="288" stroke="#ddd"/>
+<text x="82" y="292" text-anchor="end">150.9</text>
+<text x="394" y="462" text-anchor="middle">6000</text>
+<line x1="90" x2="850" y1="212" y2="212" stroke="#ddd"/>
+<text x="82" y="216" text-anchor="end">226.4</text>
+<text x="546" y="462" text-anchor="middle">8999</text>
+<line x1="90" x2="850" y1="135.99999999999997" y2="135.99999999999997" stroke="#ddd"/>
+<text x="82" y="139.99999999999997" text-anchor="end">301.8</text>
+<text x="698" y="462" text-anchor="middle">11999</text>
+<line x1="90" x2="850" y1="60" y2="60" stroke="#ddd"/>
+<text x="82" y="64" text-anchor="end">377.3</text>
+<text x="850" y="462" text-anchor="middle">14999</text>
+<text x="470" y="495" text-anchor="middle">Ukuran input (n)</text>
+<text transform="translate(22 250) rotate(-90)" text-anchor="middle">Waktu (mikrodetik)</text>
+<circle cx="90.1" cy="440.0" r="4" fill="#1f77b4"><title>Iteratif n=1: 0.030 us</title></circle>
+<circle cx="90.5" cy="439.9" r="4" fill="#1f77b4"><title>Iteratif n=10: 0.123 us</title></circle>
+<circle cx="91.0" cy="439.8" r="4" fill="#1f77b4"><title>Iteratif n=20: 0.209 us</title></circle>
+<circle cx="92.5" cy="439.5" r="4" fill="#1f77b4"><title>Iteratif n=50: 0.460 us</title></circle>
+<circle cx="95.1" cy="439.1" r="4" fill="#1f77b4"><title>Iteratif n=100: 0.872 us</title></circle>
+<circle cx="100.1" cy="438.3" r="4" fill="#1f77b4"><title>Iteratif n=200: 1.681 us</title></circle>
+<circle cx="115.3" cy="436.0" r="4" fill="#1f77b4"><title>Iteratif n=500: 4.004 us</title></circle>
+<circle cx="140.7" cy="431.9" r="4" fill="#1f77b4"><title>Iteratif n=1000: 8.079 us</title></circle>
+<circle cx="343.4" cy="396.7" r="4" fill="#1f77b4"><title>Iteratif n=5000: 42.979 us</title></circle>
+<circle cx="596.7" cy="356.3" r="4" fill="#1f77b4"><title>Iteratif n=10000: 83.112 us</title></circle>
+<circle cx="850.0" cy="313.5" r="4" fill="#1f77b4"><title>Iteratif n=14999: 125.650 us</title></circle>
+<polyline fill="none" stroke="#1f77b4" stroke-width="2" points="90.1,440.0 90.5,439.9 91.0,439.8 92.5,439.5 95.1,439.1 100.1,438.3 115.3,436.0 140.7,431.9 343.4,396.7 596.7,356.3 850.0,313.5"/>
+<text x="110" y="80" fill="#1f77b4">● Iteratif</text>
+<circle cx="90.1" cy="440.0" r="4" fill="#d62728"><title>Rekursif n=1: 0.033 us</title></circle>
+<circle cx="90.5" cy="439.8" r="4" fill="#d62728"><title>Rekursif n=10: 0.168 us</title></circle>
+<circle cx="91.0" cy="439.7" r="4" fill="#d62728"><title>Rekursif n=20: 0.289 us</title></circle>
+<circle cx="92.5" cy="439.1" r="4" fill="#d62728"><title>Rekursif n=50: 0.884 us</title></circle>
+<circle cx="95.1" cy="438.1" r="4" fill="#d62728"><title>Rekursif n=100: 1.861 us</title></circle>
+<circle cx="100.1" cy="436.3" r="4" fill="#d62728"><title>Rekursif n=200: 3.652 us</title></circle>
+<circle cx="115.3" cy="430.6" r="4" fill="#d62728"><title>Rekursif n=500: 9.374 us</title></circle>
+<circle cx="140.7" cy="420.7" r="4" fill="#d62728"><title>Rekursif n=1000: 19.171 us</title></circle>
+<circle cx="343.4" cy="335.7" r="4" fill="#d62728"><title>Rekursif n=5000: 103.518 us</title></circle>
+<circle cx="596.7" cy="216.1" r="4" fill="#d62728"><title>Rekursif n=10000: 222.273 us</title></circle>
+<circle cx="850.0" cy="60.0" r="4" fill="#d62728"><title>Rekursif n=14999: 377.301 us</title></circle>
+<polyline fill="none" stroke="#d62728" stroke-width="2" points="90.1,440.0 90.5,439.8 91.0,439.7 92.5,439.1 95.1,438.1 100.1,436.3 115.3,430.6 140.7,420.7 343.4,335.7 596.7,216.1 850.0,60.0"/>
+<text x="110" y="100" fill="#d62728">● Rekursif</text>
+</svg>
